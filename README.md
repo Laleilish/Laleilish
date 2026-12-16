@@ -5,7 +5,7 @@
 <p align="center"><strong>Software Engineer · Informatics Student</strong></p>
 
 <p align="center">
-  I'm an Software Engineer student at <strong>Universitas Pendidikan Indonesia</strong>. I build web or mobile applications, with an interest in maintainable code and straightforward user experiences.
+  I'm an Informatics student at <strong>Universitas Pendidikan Indonesia</strong>. I build web and mobile apps with a focus on maintainable code and straightforward user experiences.
 </p>
 
 ## Tech Stack & Tools
@@ -44,7 +44,7 @@
 - API integration, authentication, and application security
 - Developer tooling and automation
 
-<h2 align="center">GitHub Activity</h2>
+## Github 
 
 <p align="center">
   <a href="https://git.io/streak-stats">
@@ -59,10 +59,12 @@
   </picture>
 </p>
 
-## Let's Connect
+## Lets Connect
 
 <p>
   <a href="https://github.com/Laleilish"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" width="36" height="36"></a>
   <a href="https://www.linkedin.com/in/fbrnsyhn/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" alt="LinkedIn" width="36" height="36"></a>
   <a href="mailto:nfebri622@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" alt="Email" width="36" height="36"></a>
 </p>
+
+[See what I'm building](https://github.com/Laleilish?tab=repositories)
