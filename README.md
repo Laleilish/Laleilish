@@ -1,3 +1,5 @@
+![Laleilish's Hearth](https://questlog.cc/Laleilish/streak/royal-library?fire=themed)
+
 <h1 align="center">Hey, I'm Febriansyah Nugraha!</h1>
 
 <p align="center"><strong>Software Engineer · Informatics Student</strong></p>
