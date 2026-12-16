@@ -36,7 +36,7 @@
 
 ### Tools & Environment
 
-![Git, Docker, Linux, VS Code, and Figma](https://skillicons.dev/icons?i=git,docker,linux,vscode,figma&theme=dark)
+![Git, Docker, Linux, VS Code, Figma, and Android Studio](https://skillicons.dev/icons?i=git,docker,linux,vscode,figma,androidstudio&theme=dark)
 
 ## Currently Exploring
 
