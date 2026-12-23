@@ -5,7 +5,7 @@
 <p align="center"><strong>Software Engineer · Informatics Student</strong></p>
 
 <p align="center">
-  I'm an Informatics student at <strong>Universitas Pendidikan Indonesia</strong>. I build web and mobile apps with a focus on maintainable code and straightforward user experiences.
+  I'm an Software Engineer student at <strong>Universitas Pendidikan Indonesia</strong>. I build web and mobile apps with a focus on maintainable code and straightforward user experiences.
 </p>
 
 ## Tech Stack & Tools
