@@ -62,7 +62,7 @@
 ## Lets Connect
 
 <p>
-  <a href="https://github.com/Laleilish"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" width="36" height="36"></a>
+  <a href="https://www.instagram.com/fbrnsyhn/"><img src="https://skillicons.dev/icons?i=instagram&amp;theme=dark" alt="Instagram" width="36" height="36"></a>
   <a href="https://www.linkedin.com/in/fbrnsyhn/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" alt="LinkedIn" width="36" height="36"></a>
   <a href="mailto:nfebri622@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" alt="Email" width="36" height="36"></a>
 </p>
